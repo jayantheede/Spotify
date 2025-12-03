@@ -1,0 +1,9 @@
+vendor/
+terminals/
+agent-tools/
+.git
+.gitignore
+.DS_Store
+node_modules/
+
+
